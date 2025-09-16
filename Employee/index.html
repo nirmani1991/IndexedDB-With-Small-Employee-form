@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<!--html main start-->
+<html lang="en">
+
+
+    <!--head main start-->
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+        <meta name="description" content="">
+        <meta name="author" content="">
+
+        <!--Title-->
+        <title>Employee</title>
+
+        <!-- add icon link -->
+        <link
+            rel="icon"
+            href= "logo2.png"
+            type="image/x-icon"
+        />
+
+        <!--Stylesheets-->
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <!--head main end-->
+
+
+
+    <!--body main start-->
+    <body>
+
+        <!--Header Start-->
+        <header class="header">
+            <h1>Employee Information Form</h1>
+        </header>
+        <!--Header End-->
+
+
+        <!--Side Bar Start-->
+        <aside class="sidebar">
+            <h3>Employee Number</h3>
+                <div id="employeeList">
+                <!-- Radio buttons with student IDs will appear here -->
+                </div>
+        </aside>
+        <!--Side Bar End-->
+
+
+        <!--Main Start-->
+        <main class="main">
+            <section class="card">
+                <h2>Enter Employee Details</h2>
+
+                <!--Form Start-->
+                <form id="employeeForm" autocomplete="off">
+
+                    <!--First Line-->
+                    <div class="grid">
+
+                        <!--Employee Number-->
+                        <div class="form-group">
+                            <label for="id">Employee Number</label>
+                            <input type="number" id="id" name="id" placeholder="e.g., 1001" required />
+                            <small>Tip: Type an existing Employee Number and press Enter to load.</small>
+                        </div>
+
+
+                        <!--NIC Number-->
+                        <div class="form-group">
+                            <label for="nic">National ID Number</label>
+                            <input type="text" id="nic" name="nic" placeholder="NIC Number" required />
+                        </div>
+                    </div>
+
+
+                    <!--Second Line-->
+                    <div class="grid">
+
+                        <!--First Name-->
+                        <div class="form-group">
+                            <label for="fname">First Name</label>
+                            <input type="text" id="fname" name="fname" placeholder="First Name" required />
+                        </div>
+
+
+                        <!--Last Name-->
+                        <div class="form-group">
+                            <label for="lname">Last Name</label>
+                            <input type="text" id="lname" name="lname" placeholder="Last Name" required />
+                        </div>
+                    </div>
+
+
+                    <!--Third Line-->
+                    <div class="grid">
+
+                        <!--Age-->
+                        <div class="form-group">
+                            <label for="age">Age</label>
+                            <input type="number" id="age" name="age" min="0" placeholder="e.g., 21" required />
+                        </div>
+
+
+                        <!--Birthdate-->
+                        <div class="form-group">
+                            <label for="birthdate">Birthdate</label>
+                            <input type="date" id="birthdate" name="birthdate" required />
+                        </div>
+                    </div>
+
+
+                    <!--Address-->
+                    <div class="form-group">
+                      <label for="address">Address</label>
+                      <textarea id="address" name="address" rows="3" placeholder="No, Street, City"></textarea>
+                    </div>
+
+                    <div class="actions">
+                      <button type="button" id="saveBtn" class="btn primary">Save</button>
+                      <button type="reset" id="resetBtn" class="btn danger">Reset</button>
+                    </div>
+                </form>
+
+                <p id="status" class="status" role="status" aria-live="polite"></p>
+            </section>
+        </main>
+        <!--Main End-->
+
+
+        <!--Footer Start-->
+        <footer class="footer">
+            <p>&copy; 2025 Employee Information Form</p>
+        </footer>
+        <!--Footer End-->
+
+
+
+        <!--Javascript Start-->
+        <script src="database.js"></script>
+        <script src="javascript.js"></script>
+        <!--Javascript End-->
+
+    </body>
+    <!--body main end-->
+
+
+</html>
+<!--html main end-->
